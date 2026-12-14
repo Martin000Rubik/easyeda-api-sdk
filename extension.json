@@ -1,10 +1,10 @@
 {
-	"name": "your-extension-name",
-	"uuid": "",
-	"displayName": "填写你的扩展名称 / Your Extension Name",
-	"description": "",
-	"version": "1.0.0",
-	"publisher": "",
+	"name": "motor-joint-ext",
+	"uuid": "ab01eb7771a2411c807a528c63c71a55",
+	"displayName": "电机关节硬件助手 / Motor Joint Helper",
+	"description": "4340 电机关节项目自用扩展：从最小骨架起步，后续扩展为原理图/PCB 自动化工具",
+	"version": "1.1.0",
+	"publisher": "motor-hand-joint",
 	"engines": {
 		"eda": "^3.2.0"
 	},
@@ -15,7 +15,9 @@
 	},
 	"categories": "Other",
 	"keywords": [
-		"Tool"
+		"Tool",
+		"Schematic",
+		"PCB"
 	],
 	"images": {
 		"logo": "./images/logo.png"
@@ -28,12 +30,22 @@
 	"headerMenus": {
 		"home": [
 			{
-				"id": "menuId1",
-				"title": "Ext Menu",
+				"id": "motorJointExtHome",
+				"title": "电机关节助手",
 				"menuItems": [
 					{
+						"id": "DrawFromExample",
+						"title": "批量出图（内置示例清单）",
+						"registerFn": "drawFromExample"
+					},
+					{
+						"id": "CreateDemoProject",
+						"title": "创建示例工程...",
+						"registerFn": "createDemoProject"
+					},
+					{
 						"id": "About",
-						"title": "About...",
+						"title": "关于...",
 						"registerFn": "about"
 					}
 				]
@@ -41,25 +53,35 @@
 		],
 		"sch": [
 			{
-				"id": "menuId2",
-				"title": "Ext Menu",
+				"id": "motorJointExtSch",
+				"title": "电机关节助手",
 				"menuItems": [
 					{
-						"id": "About",
-						"title": "About...",
-						"registerFn": "about"
+						"id": "DrawFromExample",
+						"title": "批量出图（内置示例清单）",
+						"registerFn": "drawFromExample"
+					},
+					{
+						"id": "DrawFromJsonFile",
+						"title": "批量出图（从 JSON 文件）...",
+						"registerFn": "drawFromJsonFile"
+					},
+					{
+						"id": "CreateDemoProject",
+						"title": "创建示例工程...",
+						"registerFn": "createDemoProject"
 					}
 				]
 			}
 		],
 		"pcb": [
 			{
-				"id": "menuId3",
-				"title": "Ext Menu",
+				"id": "motorJointExtPcb",
+				"title": "电机关节助手",
 				"menuItems": [
 					{
 						"id": "About",
-						"title": "About...",
+						"title": "关于...",
 						"registerFn": "about"
 					}
 				]
